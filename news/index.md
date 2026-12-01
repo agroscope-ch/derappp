@@ -1,5 +1,12 @@
 # Changelog
 
+## version 0.9.4.9007
+
+Add aquatic toxicity for acequinocyl, acibenzolar-S-methyl,
+fenpyroximate, fluazifop-P-butyl, fluopyram, fluxapyroxad,
+haloxyfop-P-methyl, potassium bicarbonate, prohexadione-calcium,
+spinetoram and spirotetramat.
+
 ## version 0.9.4.9006
 
 - Add aquatic toxicity for metaldehyde, metribuzin, oxathiapiprolin,
