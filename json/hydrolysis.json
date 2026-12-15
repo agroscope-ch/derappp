@@ -52,5 +52,59 @@
     "sk": "j.efsa.2020.6230_LoEP",
     "page": 48,
     "comment": "[14C-ring] label"
+  },
+  {
+    "substance": "Folpet",
+    "DT50": 2.9,
+    "T": 298.15,
+    "pH": 5,
+    "sk": "j.efsa.2023.8139_LoEP",
+    "page": 50,
+    "comment": ""
+  },
+  {
+    "substance": "Folpet",
+    "DT50": 1.3,
+    "T": 298.15,
+    "pH": 7,
+    "sk": "j.efsa.2023.8139_LoEP",
+    "page": 50,
+    "comment": ""
+  },
+  {
+    "substance": "Folpet",
+    "DT50": 0.016388889,
+    "T": 298.15,
+    "pH": 9,
+    "sk": "j.efsa.2023.8139_LoEP",
+    "page": 50,
+    "comment": ""
+  },
+  {
+    "substance": "Ethephon",
+    "DT50": 2114.4,
+    "T": 298.15,
+    "pH": 5,
+    "sk": "j.efsa.2023.7742_LoEP",
+    "page": 45,
+    "comment": ""
+  },
+  {
+    "substance": "Ethephon",
+    "DT50": 40.8,
+    "T": 298.15,
+    "pH": 7,
+    "sk": "j.efsa.2023.7742_LoEP",
+    "page": 45,
+    "comment": ""
+  },
+  {
+    "substance": "Ethephon",
+    "DT50": 22.32,
+    "T": 298.15,
+    "pH": 9,
+    "sk": "j.efsa.2023.7742_LoEP",
+    "page": 45,
+    "comment": ""
   }
 ]

@@ -78,7 +78,10 @@ hydrolysis <- tribble(
   "j.efsa.2020.6230_LoEP", 48L, "[14C-ring] label",
   "Folpet", NA, 2.9, "h", 25, 5, "j.efsa.2023.8139_LoEP", 50, "",
   "Folpet", NA, 1.3, "h", 25, 7, "j.efsa.2023.8139_LoEP", 50, "",
-  "Folpet", NA, 59, "s", 25, 9, "j.efsa.2023.8139_LoEP", 50, ""
+  "Folpet", NA, 59, "s", 25, 9, "j.efsa.2023.8139_LoEP", 50, "",
+  "Ethephon", NA, 88.1, "d", 25, 5, "j.efsa.2023.7742_LoEP", 45, "",
+  "Ethephon", NA, 1.7, "d", 25, 7, "j.efsa.2023.7742_LoEP", 45, "",
+  "Ethephon", NA, 0.93, "d", 25, 9, "j.efsa.2023.7742_LoEP", 45, ""
   ) |>
   mutate(T = set_units(T, "°C")) |>
   mutate(T = set_units(T, "K")) |>
