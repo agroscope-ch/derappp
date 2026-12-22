@@ -15,9 +15,13 @@ may be restricted by regulatory data protection, also known as data
 exclusivity rules, as detailed for example in article 59 of Regulation
 (EC) No 1107/2009.
 
-## Documentation
+## Concept and documentation
 
-A good point to start is the vignette [“Get
+To understand the ideas behind the package, please have a look a the
+[concept
+vignette](https://agroscope-ch.github.io/derappp/articles/concept.html).
+
+A good point to learn about the technical aspects is the vignette [“Get
 Started”](https://agroscope-ch.github.io/derappp/articles/derappp.html)
 in the online documentation.
 
@@ -47,12 +51,6 @@ with `pak` installed it is as easy as
 
 pak::pak("rich-iannone/DiagrammeR@v1.0.11")
 ```
-
-## Concept and scope
-
-Please have a look a the
-[concept](https://agroscope-ch.github.io/derappp/articles/concept.html)
-for details.
 
 ## Contribute
 
