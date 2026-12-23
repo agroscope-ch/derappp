@@ -94,7 +94,7 @@ translate_substances.character <- function(x, substances = x, ..., from, to) {
     substances <- tibble(substance_de = substances) |>
       left_join(
         srppphist::srppp_substances_merged,
-        by = "substance_de", 
+        by = "substance_de",
         relationship = "many-to-many"
       ) |>
       mutate(pk = if_else(is.na(pk_v2), as.character(pk_v1), pk_v2)) |>
@@ -104,7 +104,8 @@ translate_substances.character <- function(x, substances = x, ..., from, to) {
     # Warn about unmapped substance names
     unmapped <- data.frame(substances_orig, substances) |>
       filter(is.na(substances)) |>
-      pull(substances_orig)
+      pull(substances_orig) |>
+      unique()
     if (length(unmapped) > 0) {
       warning("The following entries were not mapped to srppp keys: ",
               paste(unmapped, collapse = ", "))
@@ -148,7 +149,8 @@ translate_substances.character <- function(x, substances = x, ..., from, to) {
   original_from <- if (from_substance_de) "substance_de" else from
   untranslated <- ret |>
     filter(is.na(.data[[to]])) |>
-    pull(.data[[original_from]])
+    pull(.data[[original_from]])|>
+    unique()
 
   if (length(untranslated) > 0) {
     warning("Translation was incomplete for ",
