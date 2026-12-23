@@ -17,6 +17,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Oncorhynchus mykiss",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -38,6 +39,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Pimephales promelas",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -59,6 +61,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Oncorhynchus mykiss",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -79,6 +82,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Oncorhynchus mykiss",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -99,6 +103,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Daphnia magna",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -119,6 +124,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Daphnia magna",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -140,6 +146,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Daphnia magna",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -161,6 +168,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Daphnia magna",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -180,6 +188,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Chironomus riparius",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -199,6 +208,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Chironomus riparius",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -219,6 +229,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Selenastrum capricornutum",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -239,6 +250,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Selenastrum capricornutum",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -260,6 +272,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Scenedesmus subspicatus",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -281,6 +294,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Scenedesmus subspicatus",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -302,6 +316,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Lemna gibba",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -323,6 +338,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Lemna gibba",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   },
   {
@@ -342,6 +358,7 @@
     "reason": "EFSA LoEP",
     "reported_species": "Lemna gibba",
     "recorded": "luel",
+    "checked": "rajo",
     "file": "penconazole_aquatic_toxicity.xlsx"
   }
 ]
