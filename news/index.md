@@ -1,5 +1,9 @@
 # Changelog
 
+## version 0.9.4.9008
+
+Add aquatic toxicity for penconazole
+
 ## version 0.9.4.9007
 
 Add aquatic toxicity for acequinocyl, acibenzolar-S-methyl,
