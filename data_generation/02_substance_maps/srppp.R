@@ -35,6 +35,8 @@ srppp_map_manual <- tribble(
   "Emamectin benzoate", "5C0BFB4B-B7BF-41F4-8351-F6EEF8F45169",
   "Etoxazole", "1458",
   "Fatty acids C10-C20, potassium salts", "C9775705-3E09-4EA1-86F5-A514C7F8412B", # Name in srppp based on the EU name used for the 2013 EFSA conclusion: Fettsäuren, C7-C18-und C18 ungesättigt, Kaliumsalze
+  "Fatty acids C10-C20, potassium salts", "1875", #(pk_v1) Name in srppp "Fettsäuren C7-C18"
+  "Fatty acids C10-C20, potassium salts", "178335E8-22DB-4472-B3F2-D099BF7F9241", #(pk_v2) Name in srppp "Fettsäuren C7-C18" 
   "Flurochloridone", "1168",
   "Gibberellic acid", "1175",
   "Gibberellins", "1174",
